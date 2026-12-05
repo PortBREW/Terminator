@@ -1,7 +1,7 @@
 # Terminator
 ![Little Python running on real hardware](https://raw.githubusercontent.com/PortBREW/Terminator/main/imagery/screenshots/2026-11-26_18.16.49.262_TV.jpg)
 
-Android recompilation for the Wii U.
+Android recompilation for the Wii U. Not associated with Google, Nintendo, or the Android Open Source Project.
 ## Note about source code
 Source code and builds will not be published yet until Terminator is in a decent state. We will go under a testing period eventually.
 ## Roadmap
