@@ -5,7 +5,7 @@ Android recompilation for the Wii U. Not associated with Google, Nintendo, or th
 ## Note about source code
 Source code and builds will not be published yet until Terminator is in a decent state. We will go under a testing period eventually.
 ## Roadmap
-Native ARM games (or ones using OpenGL) are not supported yet
+Native ARM games (or ones using GLES 2.0) are not supported yet
 * Android 1.x (Original, Petit Four, Cupcake, Donut) - supported
 * Android 2.x (Eclair, Froyo, Gingerbread) - WIP (ARM/x86 games planned)
 * Android 3.x (Honeycomb) - planned
