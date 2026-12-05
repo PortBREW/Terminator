@@ -10,6 +10,7 @@ Native ARM games (or ones using OpenGL) are not supported yet
 * Android 2.x (Eclair, Froyo, Gingerbread) - WIP (ARM/x86 games planned)
 * Android 3.x (Honeycomb) - planned
 * Android 4.x (Ice Cream Sandwich, Jelly Bean, KitKat) - planned
+:* Ouya (Android 4.1.2) - planned
 * Android 5.x (Lollipop) - considered (Dalvik support is removed in this version; 64-bit applications: never)
 * Android 6.x (Marshmellow) - considered (Dalvik support is removed in this version; 64-bit applications: never)
 * Android 7.x (Nougat) and later - never 
