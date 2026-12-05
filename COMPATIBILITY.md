@@ -4,8 +4,9 @@
 | BitBlocks | Android 1.1 | Universal | Perfect | ~24-30fps | Wii U (hardware) |
 | Little Python | Android 1.6 | Universal | Perfect | Works perfectly like original game | Wii U (hardware) |
 | Little Python | Android 1.6 | Universal | Perfect | Works perfectly | Linux x86_64 (dev) |
-| PAC-MAN by Namco | Android 1.0? | Universal | In-Game | Pac-Man keeps going left | Wii U (hardware) |
-| Replica Island | Android 1.5 | Universal | Crashes | No OpenGL implementation yet | Wii U (hardware) |
+| PAC-MAN by Namco | Android 1.0? | Universal | In-Game | Pac-Man movement is erratic | Wii U (hardware) |
+| Pou | Android 1.6 | Universal | Playable | ~18-20 FPS (sharing does not work yet) | Wii U (hardware) |
+| Replica Island | Android 1.5 | Universal | Crashes | No OpenGL GLES 2.0 implementation yet | Wii U (hardware) |
 
 ## Key
 
