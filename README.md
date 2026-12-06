@@ -1,5 +1,22 @@
 # Terminator
-![Little Python running on real hardware](https://raw.githubusercontent.com/PortBREW/Terminator/main/imagery/screenshots/2026-11-26_18.16.49.262_TV.jpg)
+<table>
+  <tr>
+    <th>Little Python</th>
+    <th>Pou</th>
+  </tr>
+  <tr>
+    <td><img src="./imagery/screenshots/2026-11-26_18.16.49.262_TV.jpg" width="400"></td>
+    <td><img src="./imagery/screenshots/2026-12-02_17.45.50.628_TV.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <th>Doodle Jump</th>
+    <th>BitBlocks</th>
+  </tr>
+  <tr>
+    <td><img src="./imagery/screenshots/2026-12-05_17.45.34.076_TV.jpg" width="400"></td>
+    <td><img src="./imagery/screenshots/2026-11-26_22.56.12.580_TV.jpg" width="400"></td>
+  </tr>
+</table>
 
 Android recompilation for the Wii U. Not associated with Google, Nintendo, or the Android Open Source Project.
 ## Note about source code
