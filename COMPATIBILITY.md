@@ -8,6 +8,7 @@
 | PAC-MAN by Namco | Android 1.0? | Universal | In-Game | Pac-Man movement is erratic | Wii U (hardware) |
 | Pou | Android 1.6 | Universal | Playable | ~18-20 FPS (sharing does not work yet) | Wii U (hardware) |
 | Replica Island | Android 1.5 | Universal | Menu | Crash when attempting to start game | Wii U (hardware) |
+| Replica Island | Android 1.5 | Universal | Playable | Some levels unstable | Linux x86_64 |
 
 ## Key
 
