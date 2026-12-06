@@ -14,3 +14,6 @@ Native ARM games are not supported yet
 * Android 5.x (Lollipop) - considered (Dalvik support is removed in this version; 64-bit applications: never)
 * Android 6.x (Marshmellow) - considered (Dalvik support is removed in this version; 64-bit applications: never)
 * Android 7.x (Nougat) and later - never 
+## Donations
+You may donate to me with Crypto:
+* 42QoNGw94jnQdBVRXrYRAL4bTjrn8T2TP5ZjgUVpe822WrjAnSCy3ZqTY6umVMi6LJSy4PCFqa9g9iP2RaWjk5hpLmq1Pnn (XMR)
